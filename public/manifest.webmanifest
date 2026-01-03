@@ -1,0 +1,35 @@
+{
+  "name": "Bin Reminder",
+  "short_name": "BinReminder",
+  "description": "Never miss your bin collection day. Get personalized reminders for anywhere in Australia.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2d5a27",
+  "orientation": "portrait",
+  "scope": "/",
+  "lang": "en-AU",
+  "categories": ["utilities", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Check Schedule",
+      "short_name": "Schedule",
+      "description": "View your bin collection schedule",
+      "url": "/",
+      "icons": [{ "src": "/icons/icon.svg", "sizes": "any" }]
+    }
+  ]
+}

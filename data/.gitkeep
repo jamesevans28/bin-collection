@@ -1,0 +1,10 @@
+# Database directory
+This directory contains the SQLite database file.
+The database is created automatically when you run the server or seed script.
+
+Files:
+- bin-reminder.db - Main SQLite database
+- bin-reminder.db-wal - Write-Ahead Log (if WAL mode enabled)
+- bin-reminder.db-shm - Shared Memory file (if WAL mode enabled)
+
+These files are ignored by git.

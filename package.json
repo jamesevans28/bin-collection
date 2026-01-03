@@ -1,0 +1,44 @@
+{
+  "name": "bin-reminder",
+  "version": "1.0.0",
+  "description": "Bin collection reminder service for Australian councils",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "server": "tsx watch server/index.ts",
+    "server:prod": "node dist/server/index.js",
+    "build:server": "tsc -p tsconfig.server.json",
+    "seed": "tsx scripts/seed-data.ts",
+    "notify": "tsx server/workers/notifications.ts",
+    "generate-vapid": "tsx scripts/generate-vapid-keys.ts",
+    "deploy": "npm run build && aws s3 sync dist/ s3://$S3_BUCKET --delete"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.679.0",
+    "@aws-sdk/lib-dynamodb": "^3.679.0",
+    "compression": "^1.7.4",
+    "cors": "^2.8.5",
+    "date-fns": "^3.3.1",
+    "dotenv": "^16.4.1",
+    "express": "^4.18.2",
+    "helmet": "^7.1.0",
+    "ical-generator": "^7.0.0",
+    "uuid": "^9.0.1",
+    "web-push": "^3.6.7"
+  },
+  "devDependencies": {
+    "@types/compression": "^1.7.5",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.16",
+    "@types/uuid": "^9.0.7",
+    "@types/web-push": "^3.6.3",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.12",
+    "vite-plugin-pwa": "^0.19.2",
+    "workbox-window": "^7.0.0"
+  }
+}
